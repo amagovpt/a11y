@@ -31,6 +31,8 @@ A comunidade **"Acessibilidade e Usabilidade Digital"** é um grupo onde se pode
 
 Por vezes a Comunidade também se encontra presencialmente:
 
+- [Jornadas de Acessibilidde e Usabilidade na AP 2025](https://www.acessibilidade.gov.pt/jornadas-2025/)
+  - Jorge Fernandes. [WorkShop: Inspeção dos 10 aspetos críticos de acessibilidade funcional com a ferramenta ANDI](https://amagovpt.github.io/a11y/jornadas25/jf/)
 - [Jornadas de Acessibilidde e Usabilidade na AP 2023](https://www.acessibilidade.gov.pt/jornadas2023/)
 
 ## Declaração de Acessibilidade Web
